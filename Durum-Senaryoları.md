@@ -1,0 +1,1 @@
+1. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
