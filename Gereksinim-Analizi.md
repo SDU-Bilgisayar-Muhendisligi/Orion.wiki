@@ -1,0 +1,1 @@
+1. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
