@@ -1,0 +1,1 @@
+1. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
