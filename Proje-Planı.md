@@ -1,0 +1,1 @@
+1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
