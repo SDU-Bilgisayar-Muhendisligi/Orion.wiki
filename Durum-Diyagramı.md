@@ -1,0 +1,1 @@
+1. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
