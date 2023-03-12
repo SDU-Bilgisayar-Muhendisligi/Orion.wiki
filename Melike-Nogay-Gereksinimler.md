@@ -1,1 +1,13 @@
-HJDHDFM
+### 1. Ana Sayfa: 
+Anasayfa, bu uygulamanın en temel sayfasıdır ve uygulamayı açtığınızda ilk karşınıza çıkar. Anasayfa, kullanıcılara uygulamanın özelliklerine hızlıca erişim sağlayacak şekilde tasarlanmıştır. Bu müzik uygulamasında, anasayfada en popüler şarkılar, yeni albümler veya keşfedilecek müzikler ana sayfada bulunur. Anasayfa ayrıca, uygulamadaki diğer sayfalara erişmek için de bir yol sağlar, örneğin çalma listeleri, beğenilen şarkılar, albümler veya sanatçı sayfaları.
+### 2. Profili düzenle:
+Profil düzenleme, kullanıcıların uygulama içindeki kişisel bilgilerini ve ayarlarını değiştirmelerini sağlayan bir özelliktir. Bu özellik, kullanıcıların profil fotoğrafını veya kullanıcı adını güncellemelerine, e-posta adresleri ve kişisel bilgilerini değiştirmelerine, ülke veya bölge ayarlarının değiştirilmesine ve diğer kişisel bilgileri eklemelerine veya değiştirmelerine olanak tanır.
+### 3.Oturum kapatma:
+Oturum kapatma, kullanıcının uygulama hesabından çıkması veya uygulamadan çıkması anlamına gelir. Bu özellik, kullanıcıların gizliliğini ve güvenliğini korumalarına yardımcı olur, özellikle başka bir kişiyle cihazın kullanımını paylaşıyorlarsa veya başka bir cihazdan uygulamaya erişiyorlarsa. Oturum kapatma, genellikle uygulamanın ayarlar veya profil sayfasında bulunur ve basit bir tıklama ile yapılabilir.
+### 4.Albüm oluştur:
+Albüm oluşturma özelliği, bu müzik uygulamalasında kullanıcılara kendi albümlerini oluşturma ve daha sonra bunları çalma listelerinde veya profil sayfalarında paylaşma imkanı verir. Kullanıcılar, albüm adını, kapak fotoğrafını ve şarkıları seçerek kendi albümlerini oluşturabilirler. Bu özellik, bağımsız müzisyenler veya müzik üreticileri için de yararlıdır, çünkü kendi müziklerini uygulamada daha geniş bir kitleye sunmalarına olanak tanır.
+### 5.Şarkı Beğen:
+Bu müzik uygulamasında bulunan "şarkı beğen" özelliği, kullanıcıların favori şarkılarını işaretlemesine olanak tanır. Kullanıcılar, beğendikleri şarkıların yanındaki kalp simgesine tıklayarak şarkıyı beğenebilirler. Beğendiği şarkılar, daha sonra favori şarkılar listesine eklenir ve kullanıcılar bu listeyi kolayca erişebilir. Şarkı beğenme özelliği, kullanıcıların müzik kütüphanelerini düzenlemelerine de yardımcı olur ve en sevdikleri şarkıları bulmalarına yardımcı olur. Ayrıca, bazı müzik uygulamaları, kullanıcıların beğendikleri şarkıları analiz ederek, beğenilerine göre öneriler sunar. Bu sayede kullanıcılar, beğendikleri şarkılara benzer olan ve onların hoşuna gidebilecek şarkıları keşfedebilirler.
+### 6.Şarkı Sözleri:
+Şarkı sözleri, müzik dinleyicileri için bulunması tercih edilen bir hizmettir. Şarkı sözleri, şarkının anlamını ve duygusunu anlamaya yardımcı olur ve dinleyicilerin şarkı hakkında daha derin bir bağ kurmasına olanak tanır. Bu müzik uygulaması, şarkı sözlerini kullanıcılara sunar.
+Kullanıcılar, çalınan şarkının sözlerini uygulama içinde görüntüleyebilir ve şarkının sözlerini takip edebilirler.
