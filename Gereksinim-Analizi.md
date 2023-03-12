@@ -19,3 +19,8 @@
 18. Şarkı Oynat (Cansu Yıldırım)
 
 ### Gereksinim Dağılımları
+1.[Beyza Gürsoy Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/Beyza-G%C3%BCrsoy-Gereksinimler)
+
+2.[Melike Nogay Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/Melike-Nogay-Gereksinimler)
+
+3.[Cansu Yıldırım Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/Cansu-Y%C4%B1ld%C4%B1r%C4%B1m-Gereksinimler)
