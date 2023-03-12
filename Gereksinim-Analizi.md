@@ -1,1 +1,21 @@
-1. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
+### Gereksinimler
+1. Kaydol (Beyza Gürsoy)
+2. Parolayı Değiştir (Beyza Gürsoy)
+3. Profili Görüntüle (Beyza Gürsoy)
+4. Çalma Listesi Sırala (Beyza Gürsoy)
+5. Albüm Düzenleme (Beyza Gürsoy)
+6. Hesabı Silme (Beyza Gürsoy)
+7. Anasayfa (Melike Nogay)
+8. Profili Düzenle (Melike Nogay)
+9. Oturum Kapatma (Melike Nogay)
+10. Albüm Oluştur (Melike Nogay)
+11. Şarkı Beğen (Melike Nogay)
+12. Şarkı Sözleri (Melike Nogay)
+13. Oturum Aç (Cansu Yıldırım)
+14. Kitaplık  (Cansu Yıldırım)
+15. Hesap Genel Görünümü (Cansu Yıldırım)
+16. Profil Düzenle  (Cansu Yıldırım)
+17. Dil Ayarla (Cansu Yıldırım)
+18. Şarkı Oynat (Cansu Yıldırım)
+
+### Gereksinim Dağılımları
