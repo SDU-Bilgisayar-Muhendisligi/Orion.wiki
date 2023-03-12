@@ -15,4 +15,5 @@ Dil ayarlama, bir kullanıcının bir web sitesi veya uygulamadaki dil seçenekl
 
 ### 6.Şarkı Oynat:
 Şarkı oynatma özelliği, müzik dinleme deneyimini kişiselleştirmenin yanı sıra, dinlediğiniz şarkıların daha fazla ayrıntısına erişmenizi de sağlar. Bu özellik sayesinde, kullanıcılar dinledikleri şarkının ses ayarlarını değiştirerek müziği kendi zevklerine göre şekillendirebilirler. Ayrıca şarkı oynatma özelliği kullanıcılara şarkıların sözlerine erişme imkanı verir. 
-Şarkı sözlerini okuyarak, şarkının anlamını daha iyi anlayabilirler. Bu sayede, şarkının sözleri ile müziğin uyumunu daha iyi hissedebilirler. Ayrıca şarkıların sözlerine erişmek kullanıcılara şarkıları daha kolay ezberleme ve söyleme imkanı da verir. Bu özellik sayesinde müzik dinleme deneyimi daha pratik ve kolay hale gelir ve kullanıcılar müzikle daha fazla etkileşim kurabilirler.
+Şarkı sözlerini okuyarak, şarkının anlamını daha iyi anlayabilirler. Bu sayede, şarkının sözleri ile müziğin uyumunu daha iyi hissedebilirler. Ayrıca şarkıların sözlerine erişmek kullanıcılara şarkıları daha kolay ezberleme ve söyleme imkanı da verir. 
+Bu özellikler sayesinde müzik dinleme deneyimi daha pratik ve kolay hale gelir ve kullanıcılar müzikle daha fazla etkileşim kurabilirler.
