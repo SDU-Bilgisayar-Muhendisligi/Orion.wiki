@@ -1,1 +1,1 @@
-1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/Orion/wiki/_new)
+![Proje Planı Şablonu](https://cdn.discordapp.com/attachments/1076912256287248437/1084427548852768848/Software_Development1.png)
