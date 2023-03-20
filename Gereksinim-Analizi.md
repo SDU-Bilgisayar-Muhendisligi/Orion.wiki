@@ -6,7 +6,7 @@
 5. Albüm Düzenleme (Beyza Gürsoy)
 6. Hesabı Silme (Beyza Gürsoy)
 7. Anasayfa (Melike Nogay)
-8. Profili Düzenle (Melike Nogay)
+8. Şarkı Ara (Melike Nogay)
 9. Oturum Kapatma (Melike Nogay)
 10. Albüm Oluştur (Melike Nogay)
 11. Şarkı Beğen (Melike Nogay)
