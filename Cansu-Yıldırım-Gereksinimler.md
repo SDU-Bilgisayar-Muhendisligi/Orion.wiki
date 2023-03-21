@@ -1,4 +1,4 @@
-### 1.Oturum açma:
+### 1.Oturum aç:
 Oturum açma işlemi, bir kullanıcının bir web sitesine veya uygulamaya giriş yaparak kimlik doğrulama işlemini tamamlamasıdır. Bu işlem, kullanıcının adını ve şifresini kullanarak kimliklerini doğrulayarak gerçekleştirilir. Oturum açma, kullanıcılara kişiselleştirilmiş deneyimler sunmak ve özelleştirilmiş içerikleri, profil bilgilerini ve diğer kullanıcı verilerini kaydetmek için gereklidir.
 
 ### 2.Kitaplık:
