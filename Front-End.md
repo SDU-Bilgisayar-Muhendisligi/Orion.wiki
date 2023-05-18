@@ -15,11 +15,12 @@
 6. Profil Görüntüle
 
 # Cansu Yıldırım Tasarımlar
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
+1. Hesap genel görünümü 
+2. Profil düzenle 
+3. Dil Ayarla
+4. Parolayı değiştir
+5. Oturum kapatma
+6. Hesabı sil
 
+[Cansu Yıldırım Gereksinimleri Video](https://youtu.be/S8SwoLtIvHQ)
 
