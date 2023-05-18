@@ -14,6 +14,7 @@
 5. Oturum Aç 
 6. Profil Görüntüle
 
+[Melike Nogay Gereksinimleri Video](https://youtu.be/9BYebNEi824)
 # Cansu Yıldırım Tasarımlar
 1. Hesap Genel Görünümü 
 2. Profil Düzenle 
