@@ -6,6 +6,8 @@
 5. Kategoriler (Albüm Düzenle yerine)
 6. Albüm Oluştur
 
+[Beyza Gürsoy Gereksinimleri Videosu](https://youtu.be/-KfMGb-j5hU)
+
 # Melike Nogay Tasarımlar
 1. Anasayfa
 2. Kitaplık
