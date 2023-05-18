@@ -1,10 +1,10 @@
 # Beyza Gürsoy Tasarımlar
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
+1. Şarkı Oynat
+2. Şarkı Sözleri
+3. Şarkı Beğen
+4. Şarkı Ara
+5. Kategoriler (Albüm Düzenle yerine)
+6. Albüm Oluştur
 
 # Melike Nogay Tasarımlar
 1. Anasayfa
