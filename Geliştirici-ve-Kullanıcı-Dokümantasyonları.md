@@ -1,2 +1,2 @@
 1. [Cansu Yıldırım Kullanıcı Dokümantasyonu](https://cansus-organization.gitbook.io/kullanici-dokuemantasyonu/)
-1. [Cansu Yıldırım Geliştirici Dokümantasyonu](https://cansus-organization.gitbook.io/kullanici-dokuemantasyonu/)
+1. [Cansu Yıldırım Geliştirici Dokümantasyonu](https://cansus-organization.gitbook.io/gelistirici-dokuemantasyonu/)
