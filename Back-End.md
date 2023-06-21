@@ -6,3 +6,11 @@
 5. Dil Ayarla
 6. Oturum Kapatma
 * https://youtu.be/MBDWXJWAR8o
+
+# Beyza Gürsoy Kodlama
+1. Şarkı Oynat
+2. Şarkı Sözleri
+3. Şarkı Beğen
+4. Şarkı Ara
+5. Kategoriler
+6. Albüm Oluştur 
