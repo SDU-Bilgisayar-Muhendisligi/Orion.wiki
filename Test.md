@@ -14,7 +14,7 @@
 4. Hesap Genel Görünüm
 5. Dil Ayarla
 6. Oturum Kapatma
-* [Cansu Yıldırım Test Video](https://youtu.be/Wa7TW4eZRU0
+* [Cansu Yıldırım Test Video](https://youtu.be/Wa7TW4eZRU0)
 
 # Beyza Gürsoy Test
 1. Şarkı Oynat
