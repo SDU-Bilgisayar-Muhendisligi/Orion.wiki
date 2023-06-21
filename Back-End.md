@@ -1,3 +1,5 @@
+Docker: Kullanılmadı. REST API: Kullanıldı.
+
 # Cansu Yıldırım Back end
 1. Profil Düzenle
 2. Parolayı Değiştir
