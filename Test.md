@@ -15,3 +15,12 @@
 5. Dil Ayarla
 6. Oturum Kapatma
 * https://youtu.be/Wa7TW4eZRU0
+
+# Beyza Gürsoy Test
+1. Şarkı Oynat
+2. Şarkı Sözleri
+3. Şarkı Beğen
+4. Şarkı Ara
+5. Kategoriler
+6. Albüm Oluştur
+* [Beyza Gürsoy Test Video](https://youtu.be/vXuOogZ2oNQ)
