@@ -5,7 +5,7 @@
 4. Kaydol
 5. Oturum Aç
 6. Profil Görüntüle
-* [Melike Nogay Test Video] https://youtu.be/PA8C8diK2DI1
+*  [Melike Nogay Test Video](https://youtu.be/PA8C8diK2DI1)
 
 # Cansu Yıldırım Test
 1. Profil Düzenle
