@@ -7,7 +7,7 @@ Docker: Kullanılmadı. REST API: Kullanıldı.
 4. Hesap Genel Görünüm
 5. Dil Ayarla
 6. Oturum Kapatma
-* https://youtu.be/MBDWXJWAR8o
+[Cansu Yıldırım Back End Gereksinimler Videosu](https://youtu.be/MBDWXJWAR8o)
 
 # Beyza Gürsoy Kodlama
 1. Şarkı Oynat
