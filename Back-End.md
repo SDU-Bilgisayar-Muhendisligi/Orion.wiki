@@ -16,3 +16,11 @@ Docker: Kullanılmadı. REST API: Kullanıldı.
 4. Şarkı Ara
 5. Kategoriler
 6. Albüm Oluştur 
+
+# Melike Nogay Back-End
+1. Anasayfa
+1. Kitaplık
+1. Çalma Listesi Sırala
+1. Kaydol
+1. Oturum Aç
+1. Profil Görüntüle
